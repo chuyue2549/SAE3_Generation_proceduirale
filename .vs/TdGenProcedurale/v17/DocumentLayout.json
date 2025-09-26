@@ -1,0 +1,761 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\graphes\\graphe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\graphes\\graphe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\graphes\\sommet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\graphes\\sommet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\graphes\\coordonnees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\graphes\\coordonnees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\algorithmecartevide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\algorithmecartevide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\algorithmeeliminationsimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\algorithmeeliminationsimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\ialgorithmegeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\ialgorithmegeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\generateuraleatoire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\generateuraleatoire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vuemodele\\vuemodelecarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vuemodele\\vuemodelecarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\carte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\carte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\algorithmecartefixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\algorithmesgeneration\\realisations\\algorithmecartefixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\tdgenprocedurale.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\tdgenprocedurale.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\salle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\salle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\elements\\gridcarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\elements\\gridcarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\typesalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\typesalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ressources\\salleitem.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ressources\\salleitem.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\realisations\\ecrangeneration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\realisations\\ecrangeneration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\realisations\\ecrangeneration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\realisations\\ecrangeneration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\fabriquesalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\fabriquesalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\elements\\imagemanagersalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\elements\\imagemanagersalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandecarre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandecarre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandelong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandelong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandehaut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallegrandehaut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ressources\\sallegrandcarre.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ressources\\sallegrandcarre.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallevide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallevide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallestart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallestart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallenormale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\sallenormale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\salleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\salleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\modele\\cartes\\salles\\realisations\\salleboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\modele\\cartes\\salles\\realisations\\salleboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\elements\\boutongenerer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\elements\\boutongenerer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\realisations\\ecranaccueil.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\realisations\\ecranaccueil.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\typeecran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\typeecran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\realisations\\ecranaccueil.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\realisations\\ecranaccueil.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\ecran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\ecran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ecrans\\fabriqueecran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ecrans\\fabriqueecran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ratiowindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ratiowindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\vue\\ressources\\ecranacceuil.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\vue\\ressources\\ecranacceuil.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\obj\\Debug\\net6.0-windows\\Vue\\MainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TdGenProcedurale\\obj\\Debug\\net6.0-windows\\Vue\\MainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|c:\\users\\pp578817\\desktop\\tdgenprocedurale\\tdgenprocedurale\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFCBC0A3-B896-411A-917D-139137D4A09D}|TdGenProcedurale\\TdGenProcedurale.csproj|solutionrelative:tdgenprocedurale\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AlgorithmeEliminationSimple.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeEliminationSimple.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeEliminationSimple.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeEliminationSimple.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeEliminationSimple.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:15:08.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenerateurAleatoire.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\GenerateurAleatoire.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\GenerateurAleatoire.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\GenerateurAleatoire.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\GenerateurAleatoire.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:48:17.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AlgorithmeCarteVide.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteVide.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteVide.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteVide.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteVide.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:40:29.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sommet.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Sommet.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Sommet.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Sommet.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Sommet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:50:33.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Graphe.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Graphe.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Graphe.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Graphe.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Graphe.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwEwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:50:22.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Coordonnees.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Coordonnees.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Coordonnees.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Coordonnees.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\Graphes\\Coordonnees.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:50:08.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TdGenProcedurale.csproj",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\TdGenProcedurale.csproj",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\TdGenProcedurale.csproj",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\TdGenProcedurale.csproj",
+              "RelativeToolTip": "TdGenProcedurale\\TdGenProcedurale.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-22T13:40:25.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AlgorithmeCarteFixe.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteFixe.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteFixe.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteFixe.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\Realisations\\AlgorithmeCarteFixe.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAlgorithmeGeneration.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\IAlgorithmeGeneration.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\IAlgorithmeGeneration.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\AlgorithmesGeneration\\IAlgorithmeGeneration.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\AlgorithmesGeneration\\IAlgorithmeGeneration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VueModeleCarte.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\VueModele\\VueModeleCarte.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\VueModele\\VueModeleCarte.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\VueModele\\VueModeleCarte.cs",
+              "RelativeToolTip": "TdGenProcedurale\\VueModele\\VueModeleCarte.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FabriqueEcran.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\FabriqueEcran.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\FabriqueEcran.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\FabriqueEcran.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\FabriqueEcran.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Carte.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Carte.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Carte.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Carte.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Carte.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TypeEcran.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\TypeEcran.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\TypeEcran.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\TypeEcran.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\TypeEcran.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EcranAccueil.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Salle.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Salle.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Salle.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Salle.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Salle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADAAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GridCarte.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Elements\\GridCarte.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Elements\\GridCarte.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Elements\\GridCarte.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Elements\\GridCarte.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAD4vzsAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FabriqueSalle.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\FabriqueSalle.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\FabriqueSalle.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\FabriqueSalle.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\FabriqueSalle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\App.xaml",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\App.xaml",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\App.xaml",
+              "RelativeToolTip": "TdGenProcedurale\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SalleITEM.png",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ressources\\SalleITEM.png",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ressources\\SalleITEM.png",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ressources\\SalleITEM.png",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ressources\\SalleITEM.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TypeSalle.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\TypeSalle.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\TypeSalle.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\TypeSalle.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\TypeSalle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EcranAccueil.xaml",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranAccueil.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ImageManagerSalle.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Elements\\ImageManagerSalle.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Elements\\ImageManagerSalle.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Elements\\ImageManagerSalle.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Elements\\ImageManagerSalle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAByAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SalleGrandeCarre.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeCarre.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeCarre.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeCarre.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeCarre.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SalleGrandeHaut.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeHaut.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeHaut.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeHaut.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeHaut.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SalleGrandeLong.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeLong.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeLong.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeLong.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeLong.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EcranGeneration.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAqwCIAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EcranGeneration.xaml",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Realisations\\EcranGeneration.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SalleGrandeL1.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL1.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL1.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL1.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SalleGrandeL2.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL2.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL2.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL2.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SalleGrandeL4.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL4.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL4.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL4.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SalleGrandeL3.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL3.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL3.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL3.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleGrandeL3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SalleGrandCARRE.png",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ressources\\SalleGrandCARRE.png",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ressources\\SalleGrandCARRE.png",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ressources\\SalleGrandCARRE.png",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ressources\\SalleGrandCARRE.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BoutonGenerer.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Elements\\BoutonGenerer.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Elements\\BoutonGenerer.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Elements\\BoutonGenerer.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Elements\\BoutonGenerer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SalleNormale.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleNormale.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleNormale.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleNormale.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleNormale.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SalleBoss.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleBoss.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleBoss.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleBoss.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleBoss.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SalleVide.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleVide.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleVide.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleVide.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleVide.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SalleItem.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleItem.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleItem.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleItem.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SalleStart.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleStart.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleStart.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleStart.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Modele\\Cartes\\Salles\\Realisations\\SalleStart.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Ecran.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Ecran.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ecrans\\Ecran.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ecrans\\Ecran.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ecrans\\Ecran.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MainWindow.g.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\obj\\Debug\\net6.0-windows\\Vue\\MainWindow.g.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\obj\\Debug\\net6.0-windows\\Vue\\MainWindow.g.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\obj\\Debug\\net6.0-windows\\Vue\\MainWindow.g.cs",
+              "RelativeToolTip": "TdGenProcedurale\\obj\\Debug\\net6.0-windows\\Vue\\MainWindow.g.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAawCMAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EcranAcceuil.jpg",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ressources\\EcranAcceuil.jpg",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\Ressources\\EcranAcceuil.jpg",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\Ressources\\EcranAcceuil.jpg",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\Ressources\\EcranAcceuil.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-22T13:38:28.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\MainWindow.xaml",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T13:38:28.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\MainWindow.xaml.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAIwCAAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RatioWindow.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\RatioWindow.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\Vue\\RatioWindow.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\Vue\\RatioWindow.cs",
+              "RelativeToolTip": "TdGenProcedurale\\Vue\\RatioWindow.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwAoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\AssemblyInfo.cs",
+              "RelativeToolTip": "TdGenProcedurale\\AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TdGenProcedurale\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\pp578817\\Desktop\\TdGenProcedurale\\TdGenProcedurale\\App.xaml.cs",
+              "RelativeToolTip": "TdGenProcedurale\\App.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:38:28.612Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
